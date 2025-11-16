@@ -1,5 +1,3 @@
-# CodeAlpha_Task2
-
 # 🛍️ Global Retail Sales – Exploratory Data Analysis (EDA)
 🎯 Objectives:
 - Analyze global retail sales to uncover key business insights
